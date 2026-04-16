@@ -1,0 +1,16 @@
+/.venv/
+/__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+/node_modules/
+/web/node_modules/
+/web/.next/
+
+/web/.env.local
+
+*.png
+*.zip
+*.log
+
